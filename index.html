@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대낭요지도 — 내가 가본 길만 밝아지는 지도</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    background: #0A0F16; color: #F2F6FA;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin: 0 0 8px; }
+  .sub { color: #FFD54F; font-size: 17px; font-weight: 600; margin: 0 0 40px; }
+  h2 { font-size: 19px; font-weight: 600; letter-spacing: -0.2px; margin: 48px 0 12px; }
+  p { margin: 0 0 16px; color: rgba(242,246,250,0.85); }
+  ul { margin: 0 0 16px; padding-left: 22px; color: rgba(242,246,250,0.85); }
+  li { margin-bottom: 8px; }
+  .note {
+    border: 1px solid rgba(255,213,79,0.35); border-radius: 12px;
+    padding: 16px 20px; background: rgba(255,213,79,0.06); margin: 0 0 16px;
+  }
+  footer {
+    margin-top: 64px; padding-top: 24px;
+    border-top: 1px solid rgba(242,246,250,0.12);
+    color: rgba(242,246,250,0.5); font-size: 14px;
+  }
+  code { background: rgba(242,246,250,0.08); padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>대낭요지도</h1>
+  <p class="sub">내가 가본 길만 밝아지는 지도</p>
+
+  <p>지도가 검은 안개로 덮여 있습니다. 내가 실제로 다녀온 곳만 안개가 걷히고, 그곳이 빛으로 켜집니다. 구글 타임라인 파일을 한 번 올리면 지금까지의 발자취가 한꺼번에 드러납니다.</p>
+
+  <h2>주요 기능</h2>
+  <ul>
+    <li><strong>안개 지도</strong> — 다녀온 곳만 밝아지는 개인 탐험 지도</li>
+    <li><strong>발자취 가져오기</strong> — 구글 타임라인 JSON을 읽어 과거 이동 경로를 한 번에 복원</li>
+    <li><strong>히트맵</strong> — 자주 간 곳과 한두 번 간 곳을 빛의 세기로 구분</li>
+    <li><strong>정복률</strong> — 시도·시군구별로 얼마나 밝혔는지 집계</li>
+    <li><strong>공유 카드</strong> — 내 발자취 지도를 이미지로 저장·공유</li>
+  </ul>
+
+  <h2>위치 데이터를 다루는 방식</h2>
+  <div class="note">
+    <p style="margin:0"><strong>위치 데이터는 기기 안에만 저장되며 서버로 전송되지 않습니다.</strong> 이 앱에는 서버가 없습니다. 모든 기록은 사용자 기기의 로컬 데이터베이스에 저장되고, 앱을 삭제하면 함께 사라집니다.</p>
+  </div>
+  <p>따라서 개발자는 사용자의 위치 기록을 수집하지도, 보관하지도, 열람하지도 않습니다. 통계·정복률·히트맵 계산은 전부 기기 안에서 수행됩니다.</p>
+
+  <h2>개발 현황</h2>
+  <p>안드로이드용으로 개발 중이며 아직 출시 전입니다. 이 페이지는 개발 진행에 따라 갱신되고, 출시 시점에 개인정보처리방침 전문과 스토어 링크가 추가됩니다.</p>
+
+  <h2>지도 데이터 출처</h2>
+  <p>행정구역 경계는 통계청 SGIS 자료(공공누리 제1유형)를 사용합니다. 배경지도 출처는 공급자 확정 후 이 페이지와 앱 내에 표기합니다.</p>
+
+  <footer>
+    개인 개발 프로젝트 · 2026<br>
+    문의 창구는 출시 시점에 이 페이지에 게시합니다.
+  </footer>
+</div>
+</body>
+</html>
